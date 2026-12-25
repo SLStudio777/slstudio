@@ -68,7 +68,7 @@ const faqItems = [
   },
   {
     q: "Can I send you an AI-mastered track to improve?",
-    a: "Better: send me the unmastered mix (or even stems) and I'll master it properly from the source. If all you have is the AI-mastered file, send that - I'll tell you honestly how much can still be recovered. The free preview applies either way.",
+    a: "Better: send me the unmastered mix (or even stems) and I'll master it properly from the source. If all you have is the AI-mastered file, send that - I'll tell you honestly how much can still be recovered. The preview for €15 applies either way.",
   },
 ];
 
@@ -564,7 +564,7 @@ export default function AiVsHumanMasteringBlindTestPage() {
                 my 2026 pricing guide
               </a>
               . And if you want to run this exact experiment on your own song,
-              that's literally what my free preview is for.
+              that's literally what my preview for €15 is for.
             </p>
           </div>
 

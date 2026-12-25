@@ -1,7 +1,7 @@
 export const faqItems = [
   {
-    q: "Czy to naprawdę jest bezpłatne?",
-    a: "Tak. Bez karty, bez zakładania konta i bez automatycznych opłat. Jeśli efekt Ci się spodoba, możemy omówić pełną realizację. Jeśli nie — fragment zostaje u Ciebie i nie masz żadnych zobowiązań.",
+    q: "Ile kosztuje fragment?",
+    a: "Fragment kosztuje €15. Jeśli zamówisz pełną realizację, ta kwota zostanie odliczona od jej ceny. Nie musisz zamawiać pełnej realizacji.",
   },
   {
     q: "Co dokładnie otrzymam?",
@@ -13,7 +13,7 @@ export const faqItems = [
   },
   {
     q: "Czy mogę poprosić o fragment aranżacji lub produkcji?",
-    a: "Tak. Przy projektach aranżacyjnych bezpłatna odpowiedź może mieć formę krótkiej koncepcji produkcyjnej albo wstępnej oceny — zależnie od materiału i liczby nowych partii, które trzeba stworzyć.",
+    a: "Tak. Przy projektach aranżacyjnych odpowiedź w ramach preview może mieć formę krótkiej koncepcji produkcyjnej albo wstępnej oceny — zależnie od materiału i liczby nowych partii, które trzeba stworzyć.",
   },
   {
     q: "Jakie formaty plików mogę wysłać?",
@@ -29,7 +29,7 @@ export const faqItems = [
   },
   {
     q: "Ile trzeba czekać?",
-    a: "Zwykle 1–2 dni. Jeśli projekt jest pilny albo formularz nie działa, skorzystaj ze strony kontaktowej i napisz bezpośrednio.",
+    a: "Zwykle 1–2 dni po opłaceniu. Jeśli projekt jest pilny albo formularz nie działa, skorzystaj ze strony kontaktowej i napisz bezpośrednio.",
     contactLink: true,
   },
 ];

@@ -26,7 +26,7 @@ const DEFAULTS = {
       title: "We Discuss the Direction",
       time: "Same day",
       description:
-        "Free consultation and a short preview. I listen to your material and send back a quick processed sample, so you hear the direction before committing to anything.",
+        "We discuss your project. A processed preview is available for €15, credited toward the full project if you book.",
       badge: null,
     },
     {

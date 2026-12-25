@@ -709,7 +709,7 @@ export default function MixingMasteringCost2026PagePL() {
               Chcesz usłyszeć, co kupuje $89, zanim je wydasz?
             </h3>
             <p className="text-white/65 text-base max-w-md">
-              Wyślij mi swój utwór i otrzymaj darmowy przetworzony podgląd -
+              Wyślij mi swój utwór i otrzymaj przetworzony podgląd za €15 -
               najpierw słuchasz, potem decydujesz. Mastering $39, mix i
               mastering $89, bez ukrytych dopłat za ścieżki.
             </p>
@@ -718,7 +718,7 @@ export default function MixingMasteringCost2026PagePL() {
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Darmowy podgląd →
+              Podgląd za €15 →
             </a>
           </div>
 

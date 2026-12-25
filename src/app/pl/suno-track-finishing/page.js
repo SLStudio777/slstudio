@@ -157,8 +157,8 @@ const steps = [
   },
   {
     num: "02",
-    title: "Darmowy fragment",
-    text: "Odsyłam krótką przetworzoną próbkę i dokładną wycenę. Słyszysz kierunek, zanim cokolwiek zapłacisz.",
+    title: "Fragment za €15",
+    text: "Za €15 odsyłam krótką przetworzoną próbkę i dokładną wycenę. Tę kwotę odliczam od ceny pełnej realizacji.",
   },
   {
     num: "03",
@@ -199,11 +199,11 @@ const faq = [
   },
   {
     q: "A jeśli mój utwór potrzebuje mniej pracy, niż myślę?",
-    a: "To Ci to powiem. Po darmowym fragmencie dostajesz uczciwy zakres prac: czasem master za 39$ to naprawdę wszystko, czego utwór potrzebuje. Nigdy nie płacisz za pracę, której Twoja piosenka nie potrzebuje.",
+    a: "To Ci to powiem. Po fragmencie za €15 dostajesz uczciwy zakres prac: czasem master za 39$ to naprawdę wszystko, czego utwór potrzebuje. Nigdy nie płacisz za pracę, której Twoja piosenka nie potrzebuje.",
   },
   {
     q: "Jak wygląda płatność?",
-    a: "30% zaliczki po ustaleniu zakresu prac po darmowym fragmencie, pozostała część po akceptacji finalnego efektu. Wise albo przelew bankowy (polski IBAN); płatności kartą już wkrótce.",
+    a: "30% zaliczki po ustaleniu zakresu prac po fragmencie za €15, pozostała część po akceptacji finalnego efektu. Wise albo przelew bankowy (polski IBAN); płatności kartą już wkrótce.",
   },
 ];
 
@@ -275,7 +275,7 @@ export default function SunoTrackFinishingPagePL() {
                 boxShadow: "0 0 24px rgba(201,168,76,0.25)",
               }}
             >
-              Darmowy fragment →
+              Fragment za €15 →
             </Link>
           </div>
 
@@ -384,7 +384,7 @@ export default function SunoTrackFinishingPagePL() {
           Proste, przejrzyste ceny
         </h2>
         <p className="text-white/70 mb-8 max-w-2xl">
-          Dokładna cena po darmowym fragmencie. 30% z góry, reszta po akceptacji
+          Dokładna cena po fragmencie za €15. 30% z góry, reszta po akceptacji
           efektu.
         </p>
         <div className="grid md:grid-cols-3 gap-4">
@@ -504,10 +504,10 @@ export default function SunoTrackFinishingPagePL() {
             }}
           />
           <h2 className="text-3xl md:text-4xl font-semibold tracking-wide relative z-10">
-            Usłysz swój utwór ukończony — zanim zapłacisz
+            Usłysz, jak może zabrzmieć Twój utwór
           </h2>
           <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-            Wyślij MP3 z Suno i otrzymaj darmową przetworzoną próbkę z dokładną
+            Wyślij MP3 z Suno i otrzymaj przetworzoną próbkę za €15 z dokładną
             wyceną. Jeśli nie usłyszysz różnicy — po prostu odejdź, bez urazy.
           </p>
           <Link
@@ -520,7 +520,7 @@ export default function SunoTrackFinishingPagePL() {
               boxShadow: "0 0 30px rgba(201,168,76,0.25)",
             }}
           >
-            Darmowy fragment →
+            Fragment za €15 →
           </Link>
         </div>
       </section>

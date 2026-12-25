@@ -1801,7 +1801,7 @@ export default function SunoGuidePageRu() {
               Не уверены, что нужно вашему треку?
             </h3>
             <p className="text-white/65 text-base max-w-md">
-              Пришлите его и услышьте бесплатное превью — обработанный фрагмент
+              Пришлите его и получите превью за €15 — обработанный фрагмент
               на 60 секунд, честную оценку и точную цену. Без обязательств.
             </p>
             <a
@@ -1809,7 +1809,7 @@ export default function SunoGuidePageRu() {
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Получить бесплатное превью →
+              Получить превью за €15 →
             </a>
           </div>
 

@@ -660,7 +660,7 @@ export default function AIMixingReviewPagePL() {
               Nie wiesz, czego potrzebuje Twój utwór?
             </h3>
             <p className="text-white/65 text-sm max-w-md">
-              Wyślij go i posłuchaj darmowego 60-sekundowego podglądu — szczera
+              Wyślij go i posłuchaj 60-sekundowego podglądu za €15 — szczera
               ocena i konkretna cena, bez zobowiązań.
             </p>
             <a
@@ -668,7 +668,7 @@ export default function AIMixingReviewPagePL() {
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Odbierz darmowy podgląd →
+              Zamów podgląd za €15 →
             </a>
           </div>
 

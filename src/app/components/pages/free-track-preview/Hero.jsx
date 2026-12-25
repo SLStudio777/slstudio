@@ -24,7 +24,7 @@ import { faqItems } from "./faqData";
 const faqLabels = {
   eyebrow: "FAQ",
   heading: "Frequently Asked Questions",
-  sub: "Direct answers about the free preview, files and how it works.",
+  sub: "Direct answers about the preview for €15, files and how it works.",
   items: faqItems.map((item) => ({
     q: item.q,
     a: item.a,
@@ -73,7 +73,7 @@ function sanitizeFileName(name) {
 
 const trustChips = [
   { icon: Clock, label: "1–2 days" },
-  { icon: CreditCard, label: "No card, no account" },
+  { icon: CreditCard, label: "€15 credited toward full project" },
   { icon: BadgeCheck, label: "No obligation" },
 ];
 
@@ -94,7 +94,7 @@ const steps = [
     icon: Sparkles,
     step: "03",
     title: "You hear the difference",
-    text: "Within 1–2 days you get the processed section back, plus honest notes on what the full version needs and exactly what it would cost.",
+    text: "After payment, you usually receive the processed section within 1–2 days, plus honest notes and an exact quote for the full job.",
   },
 ];
 
@@ -259,19 +259,19 @@ export default function Hero() {
             {/* Intro group — stays intact and in natural order on mobile */}
             <div className="[@media(max-width:767px)]:order-1 flex flex-col">
               <span className="text-white/60 text-xs uppercase tracking-[0.3em]">
-                Free Preview · No Obligation
+                Track Preview · €15
               </span>
               <div className="relative mt-3">
                 <div className="hero-title-glow" aria-hidden="true" />
                 <h1 className="relative text-4xl md:text-6xl font-semibold tracking-wide">
-                  Hear Your Track, <span className="text-gold2">Free</span>
+                  Hear Your Track, <span className="text-gold2">Reimagined</span>
                 </h1>
               </div>
               <div className="mt-6">
                 <HeroWave />
               </div>
               <p className="text-white/70 text-md md:text-lg leading-relaxed mt-5">
-                Send me your track and I'll process a section of it — free. A
+                Send me your track and I'll process a section of it for €15. A
                 rough demo, a phone recording, stems, an old track that never
                 sounded right. You hear what it can become before you decide
                 anything.
@@ -313,7 +313,8 @@ export default function Hero() {
                   "A processed section of your own track (usually 30–60 seconds)",
                   "An honest assessment — what can be fixed, what can't",
                   "An exact price for the full job",
-                  "No obligation to book anything",
+                  "€15 credited toward your full project if you book",
+                  "No obligation to book the full project",
                 ].map((item) => (
                   <li
                     key={item}
@@ -385,8 +386,7 @@ export default function Hero() {
                     Got it
                   </h3>
                   <p className="text-white/60 text-sm max-w-sm">
-                    I'll listen and send your preview back within 1–2 days —
-                    check your email.
+                    Thanks for your request. I’ll be in touch by email about the next steps.
                   </p>
                 </div>
               </div>

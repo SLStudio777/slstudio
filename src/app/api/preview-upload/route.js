@@ -1,7 +1,7 @@
 import { handleUploadPresigned } from "@vercel/blob/client";
 import { issueSignedToken } from "@vercel/blob";
 
-// Maximum file size accepted for a free preview upload.
+// Maximum file size accepted for a preview for €15 upload.
 // OWNER: change this number to raise/lower the limit (keep it in sync with the
 // copy shown in the form and with the free-track-preview page checklist).
 const MAX_UPLOAD_BYTES = 100 * 1024 * 1024; // 100 MB

@@ -1414,15 +1414,15 @@ export default function BestMelodyneAlternativesPagePL() {
             </h3>
             <p className="text-white/65 text-base max-w-md">
               Korekcja wysokości to dopiero pierwszy krok. Jeśli wokal wciąż nie
-              klei się z podkładem, wyślij sesję po szczerą ocenę i darmowy
-              podgląd.
+              klei się z podkładem, wyślij sesję po szczerą ocenę i podgląd
+              za €15.
             </p>
             <a
               href="/pl/darmowy-fragment"
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Odbierz darmowy podgląd →
+              Zamów podgląd za €15 →
             </a>
           </div>
 

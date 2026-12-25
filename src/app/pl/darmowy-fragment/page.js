@@ -1,7 +1,7 @@
 import Hero from "../../components/pages/pl-darmowy-fragment/Hero";
 
 export const metadata = {
-  title: "Bezpłatny fragment miksu i masteringu",
+  title: "Fragment miksu i masteringu za €15",
   alternates: {
     canonical: "https://www.slstudio.pro/pl/darmowy-fragment",
     languages: {
@@ -11,9 +11,9 @@ export const metadata = {
     },
   },
   description:
-    "Wyślij swój utwór i odbierz bezpłatny fragment miksu lub masteringu trwający 30–60 sekund. Bez karty, bez konta i bez zobowiązań. Dema, stemy i nagrania z telefonu są mile widziane.",
+    "Wyślij swój utwór i odbierz fragment miksu lub masteringu trwający 30–60 sekund za €15. Bez obowiązku zamawiania pełnej realizacji. Dema, stemy i nagrania z telefonu są mile widziane.",
   openGraph: {
-    title: "Bezpłatny fragment miksu i masteringu | SL Studio",
+    title: "Fragment miksu i masteringu za €15 | SL Studio",
     description:
       "Najpierw usłysz własny utwór po obróbce, a dopiero później zdecyduj o pełnej realizacji.",
     type: "website",
@@ -22,15 +22,15 @@ export const metadata = {
     images: [
       {
         url: "https://www.slstudio.pro/images/Serhii-Lazariev-02.webp",
-        alt: "Bezpłatny fragment miksu i masteringu w SL Studio",
+        alt: "Fragment miksu i masteringu za €15 w SL Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bezpłatny fragment miksu i masteringu | SL Studio",
+    title: "Fragment miksu i masteringu za €15 | SL Studio",
     description:
-      "Usłysz 30–60 sekund własnego utworu po obróbce — bez karty i bez zobowiązań.",
+      "Usłysz 30–60 sekund własnego utworu po obróbce — €15 odliczane od ceny pełnej realizacji.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-02.webp"],
   },
 };
@@ -38,16 +38,16 @@ export const metadata = {
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Bezpłatny fragment miksu i masteringu",
+  name: "Fragment miksu i masteringu za €15",
   description:
-    "Bezpłatny fragment własnego utworu po obróbce, wraz z uczciwą oceną i dokładną wyceną pełnej realizacji.",
+    "Fragment własnego utworu za €15 po obróbce, wraz z uczciwą oceną i dokładną wyceną pełnej realizacji.",
   url: "https://www.slstudio.pro/pl/darmowy-fragment",
-  serviceType: "Bezpłatny fragment miksu i masteringu",
+  serviceType: "Fragment miksu i masteringu za €15",
   areaServed: ["Warszawa", "Polska", "Cały świat"],
   offers: {
     "@type": "Offer",
-    price: "0",
-    priceCurrency: "USD",
+    price: "15",
+    priceCurrency: "EUR",
     availability: "https://schema.org/InStock",
   },
   provider: {

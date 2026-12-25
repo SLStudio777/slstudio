@@ -118,7 +118,7 @@ const howItWorksLabels = {
         {
             title: "Ustalamy kierunek",
             time: "Tego samego dnia",
-            description: "Bezpłatna konsultacja i krótki fragment. Odsłuchuję materiał i odsyłam szybką próbkę obróbki, żebyś usłyszał kierunek, zanim się na cokolwiek zdecydujesz.",
+            description: "Omawiamy projekt. Możesz zamówić obrobiony fragment za €15; tę kwotę odliczę od ceny pełnej realizacji.",
             badge: null,
         },
         {
@@ -228,8 +228,8 @@ const faqLabels = {
             a: "Tak — to osobna usługa. Rozdzielam stemy, czyszczę artefakty, zastępuję słabe partie żywymi instrumentami i robię ludzki miks oraz mastering. Zobacz stronę Suno Track Finishing z pakietami.",
         },
         {
-            q: "Jak działa darmowy fragment?",
-            a: "Wysyłasz utwór, ja obrabiam krótki fragment i odsyłam za darmo. Słyszysz kierunek, zanim cokolwiek zapłacisz — bez zobowiązań.",
+            q: "Jak działa fragment za €15?",
+            a: "Wysyłasz utwór i zamawiasz fragment za €15. Jeśli zlecisz pełną realizację, odliczę tę kwotę od jej ceny.",
         },
         {
             q: "Jak wygląda płatność?",
@@ -240,7 +240,7 @@ const faqLabels = {
 
 const finalCtaLabels = {
     heading: "Gotowy odmienić swoje brzmienie?",
-    text: "Darmowy fragment Twojego utworu. Bez zobowiązań.",
+    text: "Fragment Twojego utworu za €15, odliczane od ceny pełnej realizacji.",
     button: "Wyślij swój utwór →",
     href: "/pl/darmowy-fragment",
 };

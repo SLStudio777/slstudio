@@ -20,13 +20,13 @@ function DemoFallback() {
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-white/60 max-w-2xl">
           The public audio examples are being updated. Send your own material
-          and I will prepare a free 30–60 second preview instead.
+          and I will prepare a 30–60 second preview for €15 instead.
         </p>
         <Link
           href="/free-track-preview"
           className="inline-flex mt-6 text-[#C9A84C] underline hover:text-[#e8c97a] transition"
         >
-          Get a free preview →
+          Get a preview · €15 →
         </Link>
       </div>
     </section>

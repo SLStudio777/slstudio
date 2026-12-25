@@ -288,14 +288,14 @@ export default function BestMixingPluginsPageRu() {
               Не уверены, что нужно вашему треку?
             </h3>
             <p className="text-white/65 text-sm max-w-md">
-              Пришлите его и услышьте бесплатное 60-секундное превью — честная оценка и точная цена, без обязательств.
+              Пришлите его и получите 60-секундное превью за €15 — честная оценка и точная цена, без обязательств.
             </p>
             <a
               href="/free-track-preview"
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Получить бесплатное превью →
+              Получить превью за €15 →
             </a>
           </div>
 

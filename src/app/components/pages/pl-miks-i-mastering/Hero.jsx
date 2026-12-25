@@ -51,12 +51,12 @@ export default function Hero() {
                 href="/pl/darmowy-fragment"
                 className="inline-flex items-center px-6 py-3 rounded-xl text-sm font-semibold text-white/80 hover:text-[#f5b942] transition border border-white/10 hover:border-[#C9A84C]/40"
               >
-                Odbierz bezpłatny fragment →
+                Odbierz fragment za €15 →
               </Link>
             </div>
             <p className="text-white/75 text-xs leading-relaxed">
-              Najpierw usłyszysz 30–60 sekund obrobionego materiału. Bez karty,
-              bez konta i bez zobowiązań.
+              Najpierw usłyszysz 30–60 sekund obrobionego materiału za €15,
+              bez obowiązku zamawiania pełnej realizacji.
             </p>
           </div>
           <HeroStats

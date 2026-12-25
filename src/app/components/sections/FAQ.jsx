@@ -32,8 +32,8 @@ const DEFAULTS = {
       a: "Yes \u2014 it\u2019s a dedicated service. I separate the stems, clean the artifacts, replace weak parts with live instruments and deliver a human mix and master. See the Suno Track Finishing page for packages.",
     },
     {
-      q: "How does the free preview work?",
-      a: "You send your track, I process a short section and send it back for free. You hear the direction before paying anything \u2014 no commitment.",
+      q: "How does the €15 preview work?",
+      a: "Send your track for a €15 preview. If you book the full project, the €15 is credited toward its price.",
     },
     {
       q: "How do payments work?",

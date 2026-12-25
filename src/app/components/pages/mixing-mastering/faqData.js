@@ -21,7 +21,7 @@ export const faqItems = [
   },
   {
     q: "What if I do not like the direction?",
-    a: "Before the full mix begins, I send a free processed preview so you can hear the direction. If we continue and something still needs adjustment, up to three revision rounds are included.",
+    a: "Before the full mix begins, I send a processed preview for €15 so you can hear the direction. If we continue and something still needs adjustment, up to three revision rounds are included.",
     previewLink: true,
   },
   {

@@ -25,7 +25,7 @@ export const faqItems = [
   },
   {
     q: "What if I do not like the direction?",
-    a: "I prepare a short free preview or production concept first, depending on the material. You hear the direction before committing to the full project, and up to three revision rounds are included after we continue.",
+    a: "For €15, I prepare a short preview or production concept first, depending on the material. You hear the direction before committing to the full project, and up to three revision rounds are included after we continue.",
     previewLink: true,
   },
   {

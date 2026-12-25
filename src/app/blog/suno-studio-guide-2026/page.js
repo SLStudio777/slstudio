@@ -1559,7 +1559,7 @@ export default function SunoStudioGuidePage() {
               Not sure what your track needs?
             </h3>
             <p className="text-white/65 text-base max-w-md">
-              Send it and hear a free 60-second preview — an honest assessment
+              Send it and hear a 60-second preview for €15 — an honest assessment
               and an exact price, no commitment.
             </p>
             <a
@@ -1567,7 +1567,7 @@ export default function SunoStudioGuidePage() {
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Get a Free Preview →
+              Get a Preview · €15 →
             </a>
           </div>
 

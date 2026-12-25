@@ -69,7 +69,7 @@ const faqItems = [
   },
   {
     q: "Czy mogę wysłać ci utwór po masteringu AI do poprawy?",
-    a: "Lepiej: wyślij mi miks bez masteringu (albo nawet stemy), a zrobię mastering porządnie, od źródła. Jeśli masz tylko plik po masteringu AI, wyślij go - powiem szczerze, ile jeszcze da się odzyskać. Darmowa próbka działa w obu przypadkach.",
+    a: "Lepiej: wyślij mi miks bez masteringu (albo nawet stemy), a zrobię mastering porządnie, od źródła. Jeśli masz tylko plik po masteringu AI, wyślij go - powiem szczerze, ile jeszcze da się odzyskać. Próbka za €15 działa w obu przypadkach.",
   },
 ];
 
@@ -582,7 +582,7 @@ export default function AiVsHumanMasteringBlindTestPagePl() {
                 moim przewodniku po cenach 2026
               </a>
               . A jeśli chcesz przeprowadzić dokładnie ten eksperyment na
-              własnej piosence - dosłownie po to jest moja darmowa próbka.
+              własnej piosence - dosłownie po to jest moja próbka za €15.
             </p>
           </div>
 

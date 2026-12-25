@@ -275,11 +275,11 @@ export default function AIMixingReviewPageRu() {
           <div className="rounded-2xl p-8 text-center flex flex-col items-center gap-4"
                style={{background: "rgba(201,168,76,0.06)", border: "1px solid rgba(201,168,76,0.2)"}}>
             <h3 className="text-xl font-semibold text-white">Не уверены, что нужно вашему треку?</h3>
-            <p className="text-white/65 text-sm max-w-md">Пришлите его и услышьте бесплатное 60-секундное превью — честная оценка и точная цена, без обязательств.</p>
+            <p className="text-white/65 text-sm max-w-md">Пришлите его и получите 60-секундное превью за €15 — честная оценка и точная цена, без обязательств.</p>
             <a href="/free-track-preview"
                className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
                style={{backgroundColor: "#C9A84C"}}>
-              Получить бесплатное превью →
+              Получить превью за €15 →
             </a>
           </div>
 

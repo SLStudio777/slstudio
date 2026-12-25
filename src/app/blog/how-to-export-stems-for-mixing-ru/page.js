@@ -560,7 +560,7 @@ export default function HowToExportStemsForMixingPageRu() {
                 className="underline decoration-[rgba(201,168,76,0.4)] underline-offset-4 hover:text-white transition"
                 style={{ color: "#C9A84C" }}
               >
-                бесплатное превью
+                превью за €15
               </a>{" "}
               существует ровно для этого.
             </p>

@@ -64,7 +64,7 @@ export default function Hero() {
                         <p className="text-white/70 text-md md:text-lg leading-relaxed">
                             A Warsaw studio for mixing, mastering, arrangement and production. Send a rough demo, an old recording, or just an idea — I'll take it from there.{" "}
                             <Link href="/free-track-preview" className="text-[#f5b942] hover:text-[#C9A84C] transition whitespace-nowrap">
-                                Get a free preview →
+                                Get a preview · €15 →
                             </Link>
                         </p>
                     </div>

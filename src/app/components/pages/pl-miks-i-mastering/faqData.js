@@ -25,7 +25,7 @@ export const faqItems = [
   },
   {
     q: "Co jeśli nie spodoba mi się kierunek?",
-    a: "Przed rozpoczęciem pełnego miksu wysyłam bezpłatny, obrobiony fragment, żeby można było ocenić kierunek. Jeśli zdecydujesz się kontynuować, w cenie pozostają maksymalnie trzy rundy poprawek.",
+    a: "Przed rozpoczęciem pełnego miksu wysyłam obrobiony fragment za €15, żeby można było ocenić kierunek. Jeśli zdecydujesz się kontynuować, w cenie pozostają maksymalnie trzy rundy poprawek.",
     previewLink: true,
   },
   {

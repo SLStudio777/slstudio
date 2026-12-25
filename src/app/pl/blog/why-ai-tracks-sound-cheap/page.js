@@ -619,8 +619,7 @@ export default function WhyAiTracksSoundCheapPagePl() {
             <p className="text-white/65 text-base max-w-md">
               Ten workflow to dosłownie moja praca dla klientów: stemy,
               prawdziwa perkusja, odbudowany bas, czyszczenie wokalu, miks i
-              master. Darmowy podgląd przetworzonego utworu, zanim cokolwiek
-              zapłacisz.
+              master. Podgląd przetworzonego utworu za €15, odliczane od ceny pełnej realizacji.
             </p>
             <a
               href="/pl/suno-track-finishing"

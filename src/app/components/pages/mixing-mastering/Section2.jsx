@@ -10,7 +10,7 @@ const faqLabels = {
     q: item.q,
     a: item.a,
     link: item.previewLink
-      ? { href: "/free-track-preview", label: "Get a free preview →" }
+      ? { href: "/free-track-preview", label: "Get a preview · €15 →" }
       : undefined,
   })),
 };
@@ -38,7 +38,7 @@ export default function Section2() {
           Hear what your track could become
         </h2>
         <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-          Send your track and receive a free 30–60 second processed preview, an
+          Send your track and receive a 30–60 second processed preview for €15, an
           honest assessment and an exact price for the full job.
         </p>
         <Link
@@ -51,7 +51,7 @@ export default function Section2() {
             boxShadow: "0 0 30px rgba(201,168,76,0.25)",
           }}
         >
-          Get My Free Preview →
+          Get My Preview · €15 →
         </Link>
       </div>
     </section>

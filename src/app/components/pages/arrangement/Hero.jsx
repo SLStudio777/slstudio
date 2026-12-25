@@ -51,7 +51,7 @@ export default function Hero() {
                 href="/free-track-preview"
                 className="inline-flex items-center px-6 py-3 rounded-xl text-sm font-semibold text-white/80 hover:text-[#f5b942] transition border border-white/10 hover:border-[#C9A84C]/40"
               >
-                Send Your Idea for Free →
+                Get a Preview · €15 →
               </Link>
             </div>
             <p className="text-white/75 text-xs leading-relaxed">

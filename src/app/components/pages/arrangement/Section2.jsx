@@ -10,7 +10,7 @@ const faqLabels = {
     q: item.q,
     a: item.a,
     link: item.previewLink
-      ? { href: "/free-track-preview", label: "Send your idea for a free preview →" }
+      ? { href: "/free-track-preview", label: "Send your idea for a preview for €15 →" }
       : undefined,
   })),
 };
@@ -39,8 +39,8 @@ export default function Section2() {
         </h2>
         <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
           Send the recording you already have. I will listen, explain what the
-          arrangement needs and prepare a short free concept or assessment
-          before you commit.
+          arrangement needs and prepare a short concept or assessment for €15.
+          The €15 is credited toward the full project if you book.
         </p>
         <Link
           href="/free-track-preview"

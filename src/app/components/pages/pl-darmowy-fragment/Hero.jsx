@@ -24,7 +24,7 @@ import { faqItems } from "./faqData";
 const faqLabels = {
   eyebrow: "FAQ",
   heading: "Najczęstsze pytania",
-  sub: "Konkretne odpowiedzi o darmowym fragmencie, plikach i przebiegu współpracy.",
+  sub: "Konkretne odpowiedzi o fragmencie za €15, plikach i przebiegu współpracy.",
   items: faqItems.map((item) => ({
     q: item.q,
     a: item.a,
@@ -73,7 +73,7 @@ function sanitizeFileName(name) {
 
 const trustChips = [
   { icon: Clock, label: "1–2 dni" },
-  { icon: CreditCard, label: "Bez karty, bez konta" },
+  { icon: CreditCard, label: "€15 odliczane od pełnej realizacji" },
   { icon: BadgeCheck, label: "Bez zobowiązań" },
 ];
 
@@ -94,7 +94,7 @@ const steps = [
     icon: Sparkles,
     step: "03",
     title: "Słyszysz różnicę",
-    text: "W ciągu 1–2 dni dostajesz obrobiony fragment plus szczere uwagi, czego potrzebuje pełna wersja i ile dokładnie by kosztowała.",
+    text: "Po opłaceniu zwykle w ciągu 1–2 dni dostajesz obrobiony fragment, szczerą ocenę i dokładną wycenę pełnej realizacji.",
   },
 ];
 
@@ -255,20 +255,20 @@ export default function Hero() {
             {/* Intro group */}
             <div className="[@media(max-width:767px)]:order-1 flex flex-col">
               <span className="text-white/60 text-xs uppercase tracking-[0.3em]">
-                Darmowy fragment · Bez zobowiązań
+                Fragment za €15 · Bez zobowiązań
               </span>
               <div className="relative mt-3">
                 <div className="hero-title-glow" aria-hidden="true" />
                 <h1 className="relative text-4xl md:text-6xl font-semibold tracking-wide">
                   Usłysz swój utwór,{" "}
-                  <span className="text-gold2">za darmo</span>
+                  <span className="text-gold2">na nowo</span>
                 </h1>
               </div>
               <div className="mt-6">
                 <HeroWave />
               </div>
               <p className="text-white/70 text-md md:text-lg leading-relaxed mt-5">
-                Wyślij mi swój utwór, a ja obrobię jego fragment — za darmo.
+                Wyślij mi swój utwór, a ja obrobię jego fragment za €15.
                 Robocze demo, nagranie z telefonu, ślady, stary utwór, który
                 nigdy dobrze nie brzmiał. Usłyszysz, czym może się stać, zanim
                 cokolwiek zdecydujesz.
@@ -309,7 +309,8 @@ export default function Hero() {
                   "Obrobiony fragment Twojego utworu (zwykle 30–60 sekund)",
                   "Szczera ocena — co da się poprawić, a czego nie",
                   "Dokładna cena za cał�� pracę",
-                  "Zero zobowiązań, do niczego się nie zapisujesz",
+                  "€15 odliczane od ceny pełnej realizacji",
+                  "Bez obowiązku zamawiania pełnej realizacji",
                 ].map((item) => (
                   <li
                     key={item}
@@ -377,8 +378,7 @@ export default function Hero() {
                     Mam to
                   </h3>
                   <p className="text-white/60 text-sm max-w-sm">
-                    Odsłucham i odeślę Twój fragment w ciągu 1–2 dni — sprawdzaj
-                    skrzynkę.
+                    Dziękuję za zgłoszenie. Napiszę do Ciebie w sprawie kolejnych kroków.
                   </p>
                 </div>
               </div>
@@ -446,7 +446,7 @@ export default function Hero() {
                       <option>Jeszcze nie wiem</option>
                     </select>
                     <p className="text-white/75 text-xs leading-relaxed">
-                      Przy aranżacji bezpłatna odpowiedź może mieć formę
+                      Przy aranżacji odpowiedź w ramach preview może mieć formę
                       krótkiej koncepcji produkcyjnej albo wstępnej oceny
                       materiału.
                     </p>

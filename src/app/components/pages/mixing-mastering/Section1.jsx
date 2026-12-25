@@ -20,7 +20,7 @@ const steps = [
   },
   {
     number: "02",
-    title: "Hear a free preview",
+    title: "Hear a preview for €15",
     text: "I process a 30–60 second section so you can hear the direction before booking the full job.",
   },
   {
@@ -157,7 +157,7 @@ export default function Section1() {
               href="/free-track-preview"
               className="btn-gold inline-flex justify-center items-center font-semibold px-6 py-3.5 rounded-xl text-sm text-black bg-[#C9A84C]"
             >
-              Get a Free Preview →
+              Get a Preview · €15 →
             </Link>
           </StepFlareCard>
 

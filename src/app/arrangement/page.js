@@ -18,7 +18,7 @@ export const metadata = {
   openGraph: {
     title: "Online Music Arrangement & Production | SL Studio",
     description:
-      "From a voice memo or rough demo to a complete production. Hear a free preview before booking the full project.",
+      "From a voice memo or rough demo to a complete production. Hear a preview for €15 before booking the full project.",
     type: "website",
     url: "https://www.slstudio.pro/arrangement",
     images: [
@@ -32,7 +32,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Online Music Arrangement & Production | SL Studio",
     description:
-      "Turn a rough musical idea into a complete, release-ready track — with a free preview before you book.",
+      "Turn a rough musical idea into a complete, release-ready track — with a preview for €15 before you book.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-03.webp"],
   },
 };

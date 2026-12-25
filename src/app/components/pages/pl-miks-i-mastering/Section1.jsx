@@ -19,7 +19,7 @@ const steps = [
   },
   {
     number: "02",
-    title: "Usłysz bezpłatny fragment",
+    title: "Usłysz fragment za €15",
     text: "Obrabiam 30–60 sekund, żeby można było ocenić kierunek przed zamówieniem pełnego miksu.",
   },
   {
@@ -151,7 +151,7 @@ export default function Section1() {
               href="/pl/darmowy-fragment"
               className="btn-gold inline-flex justify-center items-center font-semibold px-6 py-3.5 rounded-xl text-sm text-black bg-[#C9A84C]"
             >
-              Odbierz bezpłatny fragment →
+              Odbierz fragment za €15 →
             </Link>
           </StepFlareCard>
           <div className="rounded-2xl p-8 border border-white/[0.06] bg-white/[0.02] flex flex-col">

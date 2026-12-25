@@ -629,8 +629,8 @@ export default function MasterSunoTrackForSpotifyPage() {
             </h3>
             <p className="text-white/65 text-base max-w-md">
               I take Suno tracks apart and finish them by hand — stems,
-              artifact cleanup, live instruments, master. Free processed
-              preview before you pay anything.
+              artifact cleanup, live instruments, master. A processed
+              preview for €15, credited toward the full project.
             </p>
             <a
               href="/suno-track-finishing"

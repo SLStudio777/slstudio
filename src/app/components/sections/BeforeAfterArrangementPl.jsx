@@ -82,7 +82,7 @@ function DemoFallback() {
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-white/60 max-w-2xl">
           Publiczne przykłady są aktualizowane. Wyślij demo lub notatkę głosową,
-          a przygotuję krótką bezpłatną koncepcję albo ocenę.
+          a przygotuję krótką koncepcję albo ocenę za €15.
         </p>
         <Link
           href="/pl/darmowy-fragment"

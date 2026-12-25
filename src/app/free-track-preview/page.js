@@ -1,7 +1,7 @@
 import Hero from "../components/pages/free-track-preview/Hero";
 
 export const metadata = {
-  title: "Free Mixing & Mastering Preview",
+  title: "Mixing & Mastering Preview · €15",
   alternates: {
     canonical: "https://www.slstudio.pro/free-track-preview",
     languages: {
@@ -11,33 +11,33 @@ export const metadata = {
     },
   },
   description:
-    "Send your track and receive a free 30–60 second mixing or mastering preview before paying anything. Rough demos, phone recordings and stems are welcome. No card and no obligation.",
+    "Send your track and receive a 30–60 second mixing or mastering preview for €15. Rough demos, phone recordings and stems are welcome. No obligation to book the full project.",
   keywords: [
-    "free mixing preview",
-    "free mastering preview",
-    "free track preview",
+    "mixing preview",
+    "mastering preview",
+    "track preview",
     "send your track for mixing",
-    "free mix demo",
+    "mix demo",
     "mixing mastering Warsaw",
   ],
   openGraph: {
-    title: "Free Mixing & Mastering Preview | SL Studio",
+    title: "Mixing & Mastering Preview · €15 | SL Studio",
     description:
-      "Send your track and hear a free processed preview before you book the full job. No card and no obligation.",
+      "Send your track and hear a processed preview for €15 before you book the full job. No obligation to book the full project.",
     type: "website",
     url: "https://www.slstudio.pro/free-track-preview",
     images: [
       {
         url: "https://www.slstudio.pro/images/Serhii-Lazariev-02.webp",
-        alt: "Free track preview from SL Studio",
+        alt: "Track preview from SL Studio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Mixing & Mastering Preview | SL Studio",
+    title: "Mixing & Mastering Preview · €15 | SL Studio",
     description:
-      "Hear a free 30–60 second processed preview of your own track before deciding anything.",
+      "Hear a 30–60 second processed preview of your own track for €15 before deciding anything.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-02.webp"],
   },
 };
@@ -45,16 +45,16 @@ export const metadata = {
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Free Mixing and Mastering Preview",
+  name: "Mixing and Mastering Preview · €15",
   description:
-    "A free 30–60 second processed preview of the client's own track, including an honest assessment and exact quote for the full job.",
+    "A 30–60 second processed preview of the client's own track for €15, including an honest assessment and exact quote for the full job.",
   url: "https://www.slstudio.pro/free-track-preview",
-  serviceType: "Free audio mixing and mastering preview",
+  serviceType: "Audio mixing and mastering preview",
   areaServed: ["Warsaw", "Poland", "Worldwide"],
   offers: {
     "@type": "Offer",
-    price: "0",
-    priceCurrency: "USD",
+    price: "15",
+    priceCurrency: "EUR",
     availability: "https://schema.org/InStock",
   },
   provider: {

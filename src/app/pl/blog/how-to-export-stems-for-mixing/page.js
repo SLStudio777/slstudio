@@ -562,14 +562,14 @@ export default function HowToExportStemsForMixingPagePl() {
               >
                 stronę kontaktową
               </a>{" "}
-              - a jeśli chcesz usłyszeć, co zrobiłbym z twoim utworem, zanim
-              wydasz cokolwiek,{" "}
+              - a jeśli chcesz usłyszeć, co zrobiłbym z twoim utworem, przed zamówieniem
+              pełnej realizacji,{" "}
               <a
                 href="/pl/darmowy-fragment"
                 className="underline decoration-[rgba(201,168,76,0.4)] underline-offset-4 hover:text-white transition"
                 style={{ color: "#C9A84C" }}
               >
-                darmowa próbka
+                próbka za €15
               </a>{" "}
               istnieje dokładnie po to.
             </p>

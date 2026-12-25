@@ -73,7 +73,7 @@ function DemoFallback() {
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-white/60 max-w-2xl">
           The public examples are being updated. Send your demo or voice memo
-          and I will prepare a short free concept or assessment instead.
+          and I will prepare a short concept or assessment for €15 instead.
         </p>
         <Link
           href="/free-track-preview"

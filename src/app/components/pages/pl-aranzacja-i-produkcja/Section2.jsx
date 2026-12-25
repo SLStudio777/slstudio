@@ -10,7 +10,7 @@ const faqLabels = {
     q: item.q,
     a: item.a,
     link: item.previewLink
-      ? { href: "/pl/darmowy-fragment", label: "Wyślij pomysł na bezpłatny fragment →" }
+      ? { href: "/pl/darmowy-fragment", label: "Wyślij pomysł na fragment za €15 →" }
       : undefined,
   })),
 };
@@ -39,7 +39,7 @@ export default function Section2() {
         </h2>
         <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
           Wyślij nagranie, które już masz. Posłucham, wyjaśnię, czego potrzebuje
-          aranżacja, i przygotuję krótką bezpłatną koncepcję lub ocenę.
+          aranżacja, i przygotuję krótką koncepcję lub ocenę za €15.
         </p>
         <Link
           href="/pl/darmowy-fragment"

@@ -14,11 +14,11 @@ export const metadata = {
     },
   },
   description:
-    "Profesjonalny miks i mastering online z bezpłatnym fragmentem przed zamówieniem. Klarowne wokale, kontrolowany dół i brzmienie gotowe do publikacji. Warszawa i cała Polska.",
+    "Profesjonalny miks i mastering online z fragmentem za €15 przed zamówieniem. Klarowne wokale, kontrolowany dół i brzmienie gotowe do publikacji. Warszawa i cała Polska.",
   openGraph: {
     title: "Miks i mastering online | SL Studio",
     description:
-      "Wyślij ślady lub roboczy miks i najpierw usłysz bezpłatny, obrobiony fragment własnego utworu.",
+      "Wyślij ślady lub roboczy miks i najpierw usłysz obrobiony fragment własnego utworu za €15.",
     type: "website",
     url: "https://www.slstudio.pro/pl/miks-i-mastering",
     locale: "pl_PL",
@@ -33,7 +33,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Miks i mastering online | SL Studio",
     description:
-      "Profesjonalny miks i mastering z bezpłatnym fragmentem przed zamówieniem.",
+      "Profesjonalny miks i mastering z fragmentem za €15 przed zamówieniem.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-02.webp"],
   },
 };
@@ -43,7 +43,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Miks i mastering online",
   description:
-    "Profesjonalny miks i mastering online z bezpłatnym fragmentem przed rozpoczęciem pełnej realizacji.",
+    "Profesjonalny miks i mastering online z fragmentem za €15 przed rozpoczęciem pełnej realizacji.",
   url: "https://www.slstudio.pro/pl/miks-i-mastering",
   image: "https://www.slstudio.pro/images/Serhii-Lazariev-02.webp",
   serviceType: "Miks i mastering muzyki",

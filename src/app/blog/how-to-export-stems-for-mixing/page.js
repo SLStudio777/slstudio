@@ -553,13 +553,13 @@ export default function HowToExportStemsForMixingPage() {
                 contact page
               </a>{" "}
               - and if you want to hear what I'd do with your track before
-              spending anything, the{" "}
+              booking the full project, the{" "}
               <a
                 href="/free-track-preview"
                 className="underline decoration-[rgba(201,168,76,0.4)] underline-offset-4 hover:text-white transition"
                 style={{ color: "#C9A84C" }}
               >
-                free preview
+                preview for €15
               </a>{" "}
               exists for exactly that.
             </p>

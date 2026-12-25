@@ -25,7 +25,7 @@ export const faqItems = [
   },
   {
     q: "Co jeśli nie spodoba mi się kierunek?",
-    a: "Najpierw przygotowuję krótki bezpłatny fragment, koncepcję produkcyjną albo wstępną ocenę — zależnie od materiału. Usłyszysz kierunek przed zamówieniem pełnej realizacji, a po rozpoczęciu projektu masz do trzech rund poprawek.",
+    a: "Najpierw przygotowuję krótki fragment za €15, koncepcję produkcyjną albo wstępną ocenę — zależnie od materiału. Usłyszysz kierunek przed zamówieniem pełnej realizacji, a po rozpoczęciu projektu masz do trzech rund poprawek.",
     previewLink: true,
   },
   {

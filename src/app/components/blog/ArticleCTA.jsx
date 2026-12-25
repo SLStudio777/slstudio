@@ -10,20 +10,20 @@ import { posts } from "@/data/posts";
 const LABELS = {
     en: {
         title: "Want your track to sound like this?",
-        text: "Send it in and get a free preview — hear the difference on your own song before you pay anything.",
-        cta: "Get a free preview",
+        text: "Get a preview for €15, credited toward your full project.",
+        cta: "Get a preview · €15",
         href: "/free-track-preview",
     },
     pl: {
         title: "Chcesz, żeby Twój utwór brzmiał tak samo?",
-        text: "Prześlij go i odbierz darmowy fragment — usłysz różnicę na własnej piosence, zanim cokolwiek zapłacisz.",
-        cta: "Zamów darmowy fragment",
+        text: "Prześlij utwór i zamów fragment za €15. Ta kwota zostanie odliczona od ceny pełnej realizacji.",
+        cta: "Zamów fragment za €15",
         href: "/pl/darmowy-fragment",
     },
     ru: {
         title: "Хотите, чтобы ваш трек звучал так же?",
-        text: "Пришлите его и получите бесплатный фрагмент — услышите разницу на своей песне до оплаты.",
-        cta: "Бесплатный фрагмент",
+        text: "За €15 получите обработанный фрагмент. Сумма засчитывается в стоимость полной работы.",
+        cta: "Фрагмент за €15",
         href: "/free-track-preview",
     },
 };

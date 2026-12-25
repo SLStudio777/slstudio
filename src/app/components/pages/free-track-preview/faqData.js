@@ -1,7 +1,7 @@
 export const faqItems = [
   {
-    q: "Is this really free?",
-    a: "Yes. No card, no account and no automatic charge. If you like what you hear, we can discuss the full job. If not, keep the preview — no hard feelings.",
+    q: "How much does the preview cost?",
+    a: "The preview costs €15. If you book the full project, that amount is credited toward the full price. There is no obligation to continue.",
   },
   {
     q: "What exactly do you send back?",
@@ -13,7 +13,7 @@ export const faqItems = [
   },
   {
     q: "Can I request an arrangement or production preview?",
-    a: "Yes. For arrangement projects, the free preview may be a short production concept or an initial assessment, depending on the material and how much new instrumentation is required.",
+    a: "Yes. For arrangement projects, the preview for €15 may be a short production concept or an initial assessment, depending on the material and how much new instrumentation is required.",
   },
   {
     q: "Which file formats can I send?",
@@ -29,7 +29,7 @@ export const faqItems = [
   },
   {
     q: "How long does it take?",
-    a: "Usually 1–2 days. If the project is urgent or the upload does not work, use the contact page to reach me directly.",
+    a: "Usually 1–2 days after payment. If the project is urgent or the upload does not work, use the contact page to reach me directly.",
     contactLink: true,
   },
 ];

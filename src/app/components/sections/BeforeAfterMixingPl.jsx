@@ -28,13 +28,13 @@ function DemoFallback() {
         </h2>
         <p className="mt-4 text-sm md:text-base leading-relaxed text-white/60 max-w-2xl">
           Publiczne przykłady są aktualizowane. Wyślij własny materiał, a
-          przygotuję bezpłatny fragment trwający 30–60 sekund.
+          przygotuję fragment trwający 30–60 sekund za €15.
         </p>
         <Link
           href="/pl/darmowy-fragment"
           className="inline-flex mt-6 text-[#C9A84C] underline hover:text-[#e8c97a] transition"
         >
-          Odbierz bezpłatny fragment →
+          Odbierz fragment za €15 →
         </Link>
       </div>
     </section>

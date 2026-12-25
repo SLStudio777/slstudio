@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const DEFAULTS = {
     heading: "Ready to transform your sound?",
-    text: "Free preview of your track. No commitment.",
+    text: "Track preview for €15, credited toward your full project.",
     button: "Send Your Track →",
     href: "/free-track-preview",
 };

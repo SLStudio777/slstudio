@@ -700,12 +700,12 @@ export default function SunoStudioGuidePlPage() {
             style={{ background: "rgba(201,168,76,0.07)", border: "1px solid rgba(201,168,76,0.25)" }}>
             <h3 className="text-xl font-semibold text-white">Nie wiesz czego potrzebuje twój utwór?</h3>
             <p className="text-white/65 text-base max-w-md">
-              Wyślij go i posłuchaj bezpłatnego 60-sekundowego podglądu — uczciwa ocena i konkretna cena, bez zobowiązań.
+              Wyślij go i posłuchaj 60-sekundowego podglądu za €15 — uczciwa ocena i konkretna cena, bez zobowiązań.
             </p>
             <a href="/pl/darmowy-fragment"
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}>
-              Uzyskaj bezpłatny podgląd →
+              Zamów podgląd za €15 →
             </a>
           </div>
 

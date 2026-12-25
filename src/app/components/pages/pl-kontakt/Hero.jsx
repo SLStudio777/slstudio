@@ -595,7 +595,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Three steps — same style as the "How It Works" cards on the free preview page */}
+      {/* Three steps — same style as the "How It Works" cards on the preview for €15 page */}
       <div className="mt-20">
         <div className="mb-8">
           <span className="text-white/75 text-xs uppercase tracking-[0.3em]">
@@ -623,7 +623,7 @@ export default function Hero() {
               num: "03",
               icon: <BadgeCheck className="w-5 h-5" />,
               title: "Preview albo konkretna cena",
-              body: "Dostajesz darmowe preview fragmentu albo dokładną wycenę całości. Zero zobowiązań — decyzja należy do Ciebie.",
+              body: "Możesz zamówić preview fragmentu za €15 albo poprosić o wycenę całości. Zero zobowiązań — decyzja należy do Ciebie.",
             },
           ].map((s, i) => (
             <StepFlareCard
@@ -684,7 +684,7 @@ export default function Hero() {
               },
               {
                 q: "Mam duży plik — jak go wysłać?",
-                a: "Nie przez formularz — wrzuć link do Google Drive, Dropbox albo WeTransfer. Możesz też skorzystać ze strony darmowego preview, tam jest uploader do 100 MB.",
+                a: "Nie przez formularz — wrzuć link do Google Drive, Dropbox albo WeTransfer. Możesz też skorzystać ze strony podglądu za €15, tam jest uploader do 100 MB.",
               },
               {
                   q: "Jak wygląda płatność?",
@@ -706,7 +706,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* CTA — compact mirror of the final card on the free preview page */}
+      {/* CTA — compact mirror of the final card on the preview for €15 page */}
       <div className="mt-20 py-4">
         <div
           className="rounded-2xl p-10 text-center flex flex-col items-center gap-6 max-w-2xl mx-auto relative overflow-hidden"
@@ -733,7 +733,7 @@ export default function Hero() {
             Nie chce Ci się pisać?
           </h3>
           <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-            Po prostu wyślij utwór — dostaniesz darmowe preview, szczere uwagi i
+            Po prostu wyślij utwór — dostaniesz preview za €15, szczere uwagi i
             konkretną cenę. A potem porozmawiamy.
           </p>
           <a

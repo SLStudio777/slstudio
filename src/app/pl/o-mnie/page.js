@@ -165,7 +165,7 @@ export default function OMniePage() {
                 className="group inline-flex self-start items-center gap-2 text-sm font-medium transition hover:opacity-80"
                 style={{ color: "#C9A84C" }}
               >
-                Posłuchaj, zanim zapłacisz
+                Posłuchaj fragmentu za €15
                 <span className="transition-transform duration-200 group-hover:translate-x-1">
                   →
                 </span>
@@ -439,10 +439,10 @@ export default function OMniePage() {
             className="relative z-10 text-2xl md:text-3xl font-semibold tracking-wide"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
-            Usłysz efekt, zanim zapłacisz
+            Usłysz efekt na własnym utworze
           </h2>
           <p className="relative z-10 text-white/60 max-w-xl">
-            Wyślij swój utwór i otrzymaj darmowy fragment — szczerą ocenę i
+            Wyślij swój utwór i otrzymaj fragment za €15 — szczerą ocenę i
             dokładną cenę, bez zobowiązań.
           </p>
           <Link
@@ -456,7 +456,7 @@ export default function OMniePage() {
               boxShadow: "0 0 30px rgba(201,168,76,0.25)",
             }}
           >
-            Darmowy fragment →
+            Fragment za €15 →
           </Link>
           <p className="relative z-10 text-white/65 text-sm">
             Albo po prostu{" "}

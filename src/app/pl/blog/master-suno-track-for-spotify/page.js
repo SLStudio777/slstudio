@@ -654,8 +654,8 @@ export default function MasterSunoTrackForSpotifyPlPage() {
             </h3>
             <p className="text-white/65 text-base max-w-md">
               Rozbieram utwory z Suno na części i kończę je ręcznie — stemy,
-              czyszczenie artefaktów, żywe instrumenty, master. Darmowa
-              przetworzona zapowiedź, zanim cokolwiek zapłacisz.
+              czyszczenie artefaktów, żywe instrumenty, master. Przetworzona
+              zapowiedź za €15, odliczane od ceny pełnej realizacji.
             </p>
             <a
               href="/pl/suno-track-finishing"

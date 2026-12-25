@@ -18,7 +18,7 @@ export const metadata = {
   openGraph: {
     title: "Aranżacja i produkcja muzyczna online | SL Studio",
     description:
-      "Od notatki głosowej lub surowego demo do kompletnej produkcji. Najpierw usłyszysz bezpłatny fragment lub koncepcję.",
+      "Od notatki głosowej lub surowego demo do kompletnej produkcji. Najpierw usłyszysz fragment za €15 lub koncepcję.",
     type: "website",
     url: "https://www.slstudio.pro/pl/aranzacja-i-produkcja",
     locale: "pl_PL",
@@ -33,7 +33,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Aranżacja i produkcja muzyczna online | SL Studio",
     description:
-      "Zamień surowy pomysł w kompletny utwór — najpierw bezpłatnie sprawdź kierunek.",
+      "Zamień surowy pomysł w kompletny utwór — sprawdź kierunek dzięki preview za €15.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-03.webp"],
   },
 };

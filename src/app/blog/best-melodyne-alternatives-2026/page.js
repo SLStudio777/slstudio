@@ -1429,14 +1429,14 @@ export default function BestMelodyneAlternativesPage() {
             <p className="text-white/65 text-base max-w-md">
               Pitch correction is only the first step. If the vocal still feels
               disconnected from the track, send the session for an honest
-              assessment and a free preview.
+              assessment and a preview for €15.
             </p>
             <a
               href="/free-track-preview"
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Get a Free Preview →
+              Get a Preview · €15 →
             </a>
           </div>
 

@@ -10,7 +10,7 @@ const faqLabels = {
     q: item.q,
     a: item.a,
     link: item.previewLink
-      ? { href: "/pl/darmowy-fragment", label: "Odbierz bezpłatny fragment →" }
+      ? { href: "/pl/darmowy-fragment", label: "Odbierz fragment za €15 →" }
       : undefined,
   })),
 };
@@ -38,7 +38,7 @@ export default function Section2() {
           Usłysz, jak może zabrzmieć Twój utwór
         </h2>
         <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-          Wyślij materiał i odbierz bezpłatny fragment trwający 30–60 sekund,
+          Wyślij materiał i odbierz fragment za €15 trwający 30–60 sekund,
           uczciwą ocenę oraz dokładną cenę pełnej realizacji.
         </p>
         <Link
@@ -51,7 +51,7 @@ export default function Section2() {
             boxShadow: "0 0 30px rgba(201,168,76,0.25)",
           }}
         >
-          Chcę bezpłatny fragment →
+          Zamów fragment za €15 →
         </Link>
       </div>
     </section>

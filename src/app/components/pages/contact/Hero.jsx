@@ -594,7 +594,7 @@ export default function Hero() {
           )}
         </div>
       </div>
-      {/* Three steps — same style as the "How It Works" cards on the free preview page */}
+      {/* Three steps — same style as the "How It Works" cards on the preview for €15 page */}
       <div className="mt-20">
         <div className="mb-8">
           <span className="text-white/75 text-xs uppercase tracking-[0.3em]">
@@ -622,7 +622,7 @@ export default function Hero() {
               num: "03",
               icon: <BadgeCheck className="w-5 h-5" />,
               title: "A preview or an exact price",
-              body: "You get a free processed preview of a section, or an exact quote for the full job. No obligation — the decision is yours.",
+              body: "You can order a processed preview for €15 or request a quote for the full job. No obligation — the decision is yours.",
             },
           ].map((s, i) => (
             <StepFlareCard
@@ -683,7 +683,7 @@ export default function Hero() {
               },
               {
                 q: "My file is too big — how do I send it?",
-                a: "Not through the form — paste a link to Google Drive, Dropbox or WeTransfer. Or use the free preview page, it has an uploader that takes up to 100 MB.",
+                a: "Not through the form — paste a link to Google Drive, Dropbox or WeTransfer. Or use the preview for €15 page, it has an uploader that takes up to 100 MB.",
               },
               {
                   q: "How does payment work?",
@@ -705,7 +705,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* CTA — compact mirror of the final card on the free preview page */}
+      {/* CTA — compact mirror of the final card on the preview for €15 page */}
       <div className="mt-20 py-4">
         <div
           className="rounded-2xl p-10 text-center flex flex-col items-center gap-6 max-w-2xl mx-auto relative overflow-hidden"
@@ -732,7 +732,7 @@ export default function Hero() {
             Don't feel like writing?
           </h3>
           <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-            Just send the track instead — you'll get a free preview, honest
+            Just send the track instead — you'll get a preview for €15, honest
             notes and an exact price. Then we talk.
           </p>
           <a

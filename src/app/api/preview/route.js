@@ -107,11 +107,11 @@ export async function POST(req) {
             from: "SL Studio <noreply@slstudio.pro>",
             to: "serhii@slstudio.pro",
             replyTo: email,
-            subject: `Free preview request — ${name || email}`,
+            subject: `Preview · €15 request — ${name || email}`,
             html: `
                 <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
                     <h2 style="color: #C9A84C; border-bottom: 1px solid #C9A84C; padding-bottom: 8px;">
-                        New free preview request
+                        New preview for €15 request
                     </h2>
                     <p><strong>Name:</strong> ${safe.name}</p>
                     <p><strong>Email:</strong> <a href="mailto:${safe.email}">${safe.email}</a></p>
@@ -121,7 +121,7 @@ export async function POST(req) {
                     <hr style="border: none; border-top: 1px solid #eee; margin: 24px 0;"/>
                     ${fileBlock}
                     <hr style="border: none; border-top: 1px solid #eee; margin: 24px 0;"/>
-                    <p style="color: #999; font-size: 12px;">Sent from the Free Track Preview form on slstudio.pro</p>
+                    <p style="color: #999; font-size: 12px;">Sent from the Track Preview form on slstudio.pro</p>
                 </div>
             `,
         });

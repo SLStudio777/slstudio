@@ -53,7 +53,7 @@ export default function Footer() {
                     <Link href="/blog" onClick={handleNav("/blog")} className="text-white/60 text-sm hover:text-gold2 transition">Blog</Link>
                     <Link href="/suno-track-finishing" onClick={handleNav("/suno-track-finishing")} className="text-white/60 text-sm hover:text-gold2 transition">Suno Track Finishing</Link>
                     <Link href="/contact" onClick={handleNav("/contact")} className="text-white/60 text-sm hover:text-gold2 transition">Contact</Link>
-                    <Link href="/free-track-preview" onClick={handleNav("/free-track-preview")} className="text-white/60 text-sm hover:text-gold2 transition">Free Preview</Link>
+                    <Link href="/free-track-preview" onClick={handleNav("/free-track-preview")} className="text-white/60 text-sm hover:text-gold2 transition">Preview · €15</Link>
                 </div>
 
                 {/* Right — Contact */}

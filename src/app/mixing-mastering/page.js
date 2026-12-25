@@ -14,7 +14,7 @@ export const metadata = {
     },
   },
   description:
-    "Professional online mixing and mastering with a free preview. Vocals, guitars, drums and bass balanced for clarity, depth and release-ready sound. Based in Warsaw, working worldwide.",
+    "Professional online mixing and mastering with a preview for €15. Vocals, guitars, drums and bass balanced for clarity, depth and release-ready sound. Based in Warsaw, working worldwide.",
   keywords: [
     "online mixing and mastering services",
     "professional mixing engineer",
@@ -27,7 +27,7 @@ export const metadata = {
   openGraph: {
     title: "Online Mixing & Mastering Services | SL Studio",
     description:
-      "Send your stems or rough mix and hear a free processed preview before booking the full job.",
+      "Send your stems or rough mix and hear a processed preview for €15 before booking the full job.",
     type: "website",
     url: "https://www.slstudio.pro/mixing-mastering",
     images: [
@@ -41,7 +41,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Online Mixing & Mastering Services | SL Studio",
     description:
-      "Professional mixing and mastering focused on clarity, depth and emotion — with a free preview before you book.",
+      "Professional mixing and mastering focused on clarity, depth and emotion — with a preview for €15 before you book.",
     images: ["https://www.slstudio.pro/images/Serhii-Lazariev-02.webp"],
   },
 };
@@ -51,7 +51,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Online Mixing & Mastering",
   description:
-    "Professional online mixing and mastering with a free preview, based in Warsaw and available worldwide.",
+    "Professional online mixing and mastering with a preview for €15, based in Warsaw and available worldwide.",
   url: "https://www.slstudio.pro/mixing-mastering",
   image: "https://www.slstudio.pro/images/Serhii-Lazariev-02.webp",
   serviceType: "Music mixing and mastering",

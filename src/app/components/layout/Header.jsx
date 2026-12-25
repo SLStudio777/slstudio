@@ -141,7 +141,7 @@ export default function Header() {
                                 <path className="arc-3" d="M0 18 L5 16 L3 19 L7 17 L10 19" stroke="#e8c97a" strokeWidth="0.8" strokeLinejoin="round" />
                             </svg>
                         </span>
-                        <Link href="/free-track-preview" onClick={handleNav("/free-track-preview")} className="beam-btn btn-gold px-4 py-2 rounded-lg font-semibold whitespace-nowrap" style={{ color: "#161616", border: "1px solid transparent", background: brightGold, boxShadow: "0 0 30px rgba(201,168,76,0.45), 0 0 70px rgba(201,168,76,0.15)" }}>Free Preview</Link>
+                        <Link href="/free-track-preview" onClick={handleNav("/free-track-preview")} className="beam-btn btn-gold px-4 py-2 rounded-lg font-semibold whitespace-nowrap" style={{ color: "#161616", border: "1px solid transparent", background: brightGold, boxShadow: "0 0 30px rgba(201,168,76,0.45), 0 0 70px rgba(201,168,76,0.15)" }}>Preview · €15</Link>
                     </li>
                 </ul>
                 <button onClick={() => setOpen(!open)} className="min-[1081px]:hidden flex flex-col justify-center items-center gap-[5px] w-8 h-8" aria-label="Menu">
@@ -169,7 +169,7 @@ export default function Header() {
                                     <path className="arc-3" d="M19 0 L17 3 L20 2 L18 7 L21 6 L19 10" stroke="#e8c97a" strokeWidth="0.8" strokeLinejoin="round" />
                                 </svg>
                             </span>
-                            <Link href="/free-track-preview" onClick={handleNav("/free-track-preview", true)} className="beam-btn btn-gold px-4 py-2.5 rounded-lg font-semibold" style={{ color: "#161616", border: "1px solid transparent", background: brightGold, boxShadow: "0 0 30px rgba(201,168,76,0.45), 0 0 70px rgba(201,168,76,0.15)" }}>Free Preview</Link>
+                            <Link href="/free-track-preview" onClick={handleNav("/free-track-preview", true)} className="beam-btn btn-gold px-4 py-2.5 rounded-lg font-semibold" style={{ color: "#161616", border: "1px solid transparent", background: brightGold, boxShadow: "0 0 30px rgba(201,168,76,0.45), 0 0 70px rgba(201,168,76,0.15)" }}>Preview · €15</Link>
                         </li>
                     </ul>
                 </div>

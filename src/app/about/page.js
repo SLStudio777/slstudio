@@ -173,7 +173,7 @@ export default function AboutPage() {
                 className="group inline-flex self-start items-center gap-2 text-sm font-medium transition hover:opacity-80"
                 style={{ color: "#C9A84C" }}
               >
-                Hear it before you pay
+                Hear a preview for €15
                 <span className="transition-transform duration-200 group-hover:translate-x-1">
                   →
                 </span>
@@ -441,10 +441,10 @@ export default function AboutPage() {
             className="relative z-10 text-2xl md:text-3xl font-semibold tracking-wide"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
-            Hear it before you pay
+            Hear a preview for €15
           </h2>
           <p className="relative z-10 text-white/60 max-w-xl">
-            Send your track and get a free preview — an honest assessment and an
+            Send your track and get a preview for €15 — an honest assessment and an
             exact price, no commitment.
           </p>
           <Link
@@ -458,7 +458,7 @@ export default function AboutPage() {
               boxShadow: "0 0 30px rgba(201,168,76,0.25)",
             }}
           >
-            Get a Free Preview →
+            Get a Preview · €15 →
           </Link>
           <p className="relative z-10 text-white/65 text-sm">
             Or just{" "}

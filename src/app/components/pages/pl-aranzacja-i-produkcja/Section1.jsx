@@ -160,7 +160,7 @@ export default function Section1() {
             href="/pl/darmowy-fragment"
             className="btn-gold inline-flex justify-center items-center font-semibold px-6 py-3.5 rounded-xl text-sm text-black bg-[#C9A84C] flex-shrink-0"
           >
-            Wyślij pomysł bezpłatnie →
+            Zamów preview za €15 →
           </Link>
         </div>
       </div>

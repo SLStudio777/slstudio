@@ -598,8 +598,8 @@ export default function WhyAiTracksSoundCheapPage() {
             </h3>
             <p className="text-white/65 text-base max-w-md">
               This workflow is literally what I do for clients: stems, real
-              drums, rebuilt bass, vocal cleanup, mix and master. Free
-              processed preview before you pay anything.
+              drums, rebuilt bass, vocal cleanup, mix and master. A
+              processed preview for €15, credited toward the full project.
             </p>
             <a
               href="/suno-track-finishing"

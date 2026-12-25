@@ -192,8 +192,8 @@ export default function SectionIndicator() {
                 }}
             >
                 {isPolish
-                    ? "Chcesz, żeby Twój utwór brzmiał tak? → Darmowy fragment"
-                    : "Want your track to sound like this? → Free preview"}
+                    ? "Chcesz, żeby Twój utwór brzmiał tak? → Fragment za €15"
+                    : "Want your track to sound like this? → Preview · €15"}
             </a>
         </nav>
     );

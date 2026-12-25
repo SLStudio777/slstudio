@@ -63,7 +63,7 @@ export default function Hero() {
                         <p className="text-white/70 text-md md:text-lg leading-relaxed">
                             Warszawskie studio miksu, masteringu, aranżacji i produkcji. Wyślij robocze demo, stare nagranie albo sam pomysł — resztą zajmę się ja.{" "}
                             <Link href="/pl/darmowy-fragment" className="text-[#f5b942] hover:text-[#C9A84C] transition whitespace-nowrap">
-                                Darmowy fragment →
+                                Fragment za €15 →
                             </Link>
                         </p>
                     </div>

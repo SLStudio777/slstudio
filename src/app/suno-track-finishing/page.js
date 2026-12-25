@@ -157,8 +157,8 @@ const steps = [
   },
   {
     num: "02",
-    title: "Free preview",
-    text: "I send back a short processed sample and an exact quote. You hear the direction before paying anything.",
+    title: "Preview · €15",
+    text: "For €15, I send a short processed sample and an exact quote. The €15 is credited toward the full project.",
   },
   {
     num: "03",
@@ -199,11 +199,11 @@ const faq = [
   },
   {
     q: "What if my track needs less work than I think?",
-    a: "Then I'll say so. After the free preview you get an honest scope: sometimes a $39 master is genuinely all a track needs. You never pay for work your song doesn't need.",
+    a: "Then I'll say so. After the preview for €15 you get an honest scope: sometimes a $39 master is genuinely all a track needs. You never pay for work your song doesn't need.",
   },
   {
     q: "How does payment work?",
-    a: "30% upfront once we agree on the scope after your free preview, the rest after you approve the final result. Wise or bank transfer (Polish IBAN); card payments are coming soon.",
+    a: "30% upfront once we agree on the scope after your preview for €15, the rest after you approve the final result. Wise or bank transfer (Polish IBAN); card payments are coming soon.",
   },
 ];
 
@@ -276,7 +276,7 @@ export default function SunoTrackFinishingPage() {
                 boxShadow: "0 0 24px rgba(201,168,76,0.25)",
               }}
             >
-              Get a Free Preview →
+              Get a Preview · €15 →
             </Link>
           </div>
 
@@ -384,7 +384,7 @@ export default function SunoTrackFinishingPage() {
           Simple, transparent pricing
         </h2>
         <p className="text-white/70 mb-8 max-w-2xl">
-          Exact price confirmed after the free preview. 30% upfront, the rest
+          Exact price confirmed after the €15 preview, credited toward the full project. 30% upfront, the rest
           after you approve the result.
         </p>
         <div className="grid md:grid-cols-3 gap-4">
@@ -504,10 +504,10 @@ export default function SunoTrackFinishingPage() {
             }}
           />
           <h2 className="text-3xl md:text-4xl font-semibold tracking-wide relative z-10">
-            Hear your track finished — before you pay
+            Hear what your track can become
           </h2>
           <p className="text-white/65 text-base leading-relaxed max-w-xl relative z-10">
-            Send the Suno MP3 and get a free processed preview with an exact
+            Send the Suno MP3 and get a processed preview for €15 with an exact
             quote. If you don't hear the difference, walk away — no hard
             feelings.
           </p>
@@ -521,7 +521,7 @@ export default function SunoTrackFinishingPage() {
               boxShadow: "0 0 30px rgba(201,168,76,0.25)",
             }}
           >
-            Get a Free Preview →
+            Get a Preview · €15 →
           </Link>
         </div>
       </section>

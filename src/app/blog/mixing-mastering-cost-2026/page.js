@@ -559,8 +559,8 @@ export default function MixingMasteringCost2026Page() {
               And because trust is the honest bottleneck at every tier, I
               solve it the direct way:{" "}
               <strong className="text-white">
-                you send a track, I process a preview, you listen before
-                paying anything
+                you send a track and I process a preview for €15, which is
+                credited toward the full project if you book
               </strong>
               . The before/after test from section 3 - applied to your own
               song instead of someone else's demo.
@@ -665,7 +665,7 @@ export default function MixingMasteringCost2026Page() {
               Want to hear what $89 buys before you spend it?
             </h3>
             <p className="text-white/65 text-base max-w-md">
-              Send me your track and get a free processed preview - you listen
+              Send me your track and get a processed preview for €15 - you listen
               first, then decide. Mastering $39, mix &amp; master $89, no
               hidden per-stem fees.
             </p>
@@ -674,7 +674,7 @@ export default function MixingMasteringCost2026Page() {
               className="inline-flex items-center gap-2 text-black font-semibold px-8 py-4 rounded-xl hover:opacity-90 transition text-sm"
               style={{ backgroundColor: "#C9A84C" }}
             >
-              Get a Free Preview →
+              Get a Preview · €15 →
             </a>
           </div>
 
